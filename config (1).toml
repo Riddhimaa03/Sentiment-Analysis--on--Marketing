@@ -1,0 +1,9 @@
+
+[theme]
+# Allow user to toggle Light/Dark manually
+base = null
+primaryColor = "#4B8BBE"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#262730"
+font = "sans serif"
